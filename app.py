@@ -75,7 +75,7 @@ def build_agent(key):
         temperature=0
     )
  
-    job_df = pd.read_csv("jobs.csv")
+    job_df = pd.read_csv("job.csv")
  
     @tool
     def analyze_resume(resume: str) -> str:
